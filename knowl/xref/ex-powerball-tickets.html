@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">How Many Powerball Tickets Are Possible?</span>
+</h2>
+<div class="para logical">
+<div class="para">To play Powerball, you</div>
+<ul class="disc" id="ex-powerball-tickets-2-1-1">
+<li>
+<div class="para">choose five numbers from 1 to 69 (no repeats), and then<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li>
+<div class="para">choose one Powerball number from 1 to 26, which can repeat one of the first five.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">This creates a six-number game slip. There are multiple ways to win, but to win the jackpot you must match all five numbers and the Powerball. How many different game slips are possible?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para">Take a moment to think: is this a permutation or a combination? The answer is a little tricky. Suppose you choose 25, 2, 11, 19, and 62, and then choose 13 for the Powerball. Once you submit your game slip, the first five numbers are put in order for you, so the order of your selection does not matter.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">Five numbers:</em> the number of ways to choose the first five numbers is a combination of five items chosen from sixty-nine, with <span class="process-math">\(n = 69\)</span> and <span class="process-math">\(r = 5\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{}_{69}C_{5} = \frac{69!}{(69 - 5)! \, 5!} = 11{,}238{,}513 \text{ ways.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">
+<em class="alert">The Powerball number:</em> for every way to choose the five numbers, there are still 26 ways to choose the Powerball number. Applying the FCP,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+{}_{69}C_{5} \cdot 26 = 11{,}238{,}513 \cdot 26 = 292{,}201{,}338 \text{ game slips.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">So the answer to the guessing question at the start of these notes is about 292 million: far more than 69 million, but well short of billions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.18.1"><a tabindex="-1" href="#ex-powerball-tickets-3" title="Copy heading and permalink for Solution 1.18.1" aria-label="Copy heading and permalink for Solution 1.18.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.18: How Many Powerball Tickets Are Possible?"><a tabindex="-1" href="#ex-powerball-tickets" title="Copy heading and permalink for Example 1.18: How Many Powerball Tickets Are Possible?" aria-label="Copy heading and permalink for Example 1.18: How Many Powerball Tickets Are Possible?">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec-counting-methods.html#ex-powerball-tickets">In Context</a></span>
+</body>
+</html>

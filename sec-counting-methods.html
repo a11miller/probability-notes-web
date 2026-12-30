@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Counting Methods</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/css/theme-default-modern.min.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends decimal; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from 'https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta name="twitter:image" content="https://pub.pretext.plus/o/1bc17c38-cff1-47a2-a856-bbfaddbc5624/probability-notes-web/external/pretext-plus/icon.svg">
+<meta property="og:image" content="https://pub.pretext.plus/o/1bc17c38-cff1-47a2-a856-bbfaddbc5624/probability-notes-web/external/pretext-plus/icon.svg">
+<meta name="twitter:image:alt" content="Document Logo">
+<meta property="og:image:alt" content="Document Logo">
+<meta name="twitter:title" content="Math 105 Probability Lecture Notes">
+<meta property="og:title" content="Math 105 Probability Lecture Notes">
+<meta name="twitter:description" content="A document authored using PreTeXt.Plus, the hosted platform for authoring using the free and open source PreTeXt markup language.">
+<meta property="og:description" content="A document authored using PreTeXt.Plus, the hosted platform for authoring using the free and open source PreTeXt markup language.">
+<meta name="twitter:card" content="summary_large_image">
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/jquery.min.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.60/dist/_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext article ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="https://pretext.plus"><img src="external/pretext-plus/icon.svg" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="document.html"><span class="title">Math 105 Probability Lecture Notes</span></a></div>
+<p class="byline"></p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="document-2.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="document.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-intro-probability.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="document-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-counting-methods.html" class="internal"><span class="codenumber">1</span> <span class="title">Counting Methods</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-counting-methods">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-counting-methods.html#subsec-fcp" class="internal"><span class="codenumber">1.1</span> <span class="title">The Fundamental Counting Principle</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-counting-methods.html#subsec-factorials" class="internal"><span class="codenumber">1.2</span> <span class="title">Factorials</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-counting-methods.html#subsec-permutations" class="internal"><span class="codenumber">1.3</span> <span class="title">Permutations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-counting-methods.html#subsec-combinations" class="internal"><span class="codenumber">1.4</span> <span class="title">Combinations</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-intro-probability.html" class="internal"><span class="codenumber">2</span> <span class="title">Introduction to Probability</span></a></div>
+<ul id="ptx-toc-group-sec-intro-probability" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-intro-probability.html#subsec-theoretical-probability" class="internal"><span class="codenumber">2.1</span> <span class="title">Experiments, Outcomes, and Events</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-intro-probability.html#subsec-empirical-probability" class="internal"><span class="codenumber">2.2</span> <span class="title">Empirical Probability and Contingency Tables</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-complements.html" class="internal"><span class="codenumber">3</span> <span class="title">Complements</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-or-probability.html" class="internal"><span class="codenumber">4</span> <span class="title">“OR” Probability</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-conditional-probability.html" class="internal"><span class="codenumber">5</span> <span class="title">Conditional Probability</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-and-probability.html" class="internal"><span class="codenumber">6</span> <span class="title">“AND” Probability</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-probability-perms-combos.html" class="internal"><span class="codenumber">7</span> <span class="title">Probability with Permutations and Combinations</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-expected-value.html" class="internal"><span class="codenumber">8</span> <span class="title">Expected Value</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-counting-methods">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Counting Methods</span>
+</h1>
+<section class="subsection" id="subsec-fcp">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Fundamental Counting Principle</span>
+</h2>
+<div class="para" id="subsec-fcp-2">Let’s start with a simple example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-fcp-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-ice-cream" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An Ice Cream Shop.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-ice-cream-2-1">You visit an ice cream shop that has 10 flavors available. There are also 3 different cones to choose from. How many different flavor and cone pairings can you order?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-ice-cream-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-ice-cream-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-ice-cream-3-1">Once you have selected a flavor, you have 3 cones to choose from, and those 3 cone options are available for <em class="emphasis">each</em> of the 10 flavors. We can organize this with the <dfn class="terminology">slot method</dfn>: make one slot for each choice to be made, record the number of options for each slot, and multiply.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-ice-cream-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Choice to make</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Ice cream flavor</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Cone</th>
+</tr>
+<tr>
+<th scope="row" class="l m b0 r0 l0 t0 lines">Number of options</th>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+</tr>
+</table></div>
+<div class="para" id="ex-ice-cream-3-3">Multiplying the slots gives <span class="process-math">\(10 \cdot 3 = 30\)</span> total options to pick from!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-ice-cream-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.1.1"><a tabindex="-1" href="#ex-ice-cream-3" title="Copy heading and permalink for Solution 1.1.1" aria-label="Copy heading and permalink for Solution 1.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.1: An Ice Cream Shop"><a tabindex="-1" href="#ex-ice-cream" title="Copy heading and permalink for Example 1.1: An Ice Cream Shop" aria-label="Copy heading and permalink for Example 1.1: An Ice Cream Shop">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-fcp-4">This is an example of the Fundamental Counting Principle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-fcp-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-fcp"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Fundamental Counting Principle.</span>
+</h3>
+<div class="para" id="def-fcp-2-1">The <dfn class="terminology">Fundamental Counting Principle</dfn> (FCP) states: if you can choose one item from a group of <span class="process-math">\(M\)</span> items and a second item from a group of <span class="process-math">\(N\)</span> items, then the total number of two-item choices is <span class="process-math">\(M \cdot N\text{.}\)</span> Further, the number of ways a series of successive things can occur is found by multiplying the number of ways each thing can occur.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-fcp-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2: The Fundamental Counting Principle"><a tabindex="-1" href="#def-fcp" title="Copy heading and permalink for Definition 1.2: The Fundamental Counting Principle" aria-label="Copy heading and permalink for Definition 1.2: The Fundamental Counting Principle">🔗</a></div>
+</article>
+<details id="ex-license-plates" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rhode Island License Plates.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-license-plates-2-1">In Rhode Island, a common license plate scheme is two letters followed by three digits (0 through 9). How many plates are possible?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-license-plates-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-license-plates-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-license-plates-3-1">There are 26 options for each letter and 10 options for each digit.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-license-plates-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Choice to make</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Letter</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Letter</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+</tr>
+<tr>
+<th scope="row" class="l m b0 r0 l0 t0 lines">Number of options</th>
+<td class="c m b0 r0 l0 t0 lines">26</td>
+<td class="c m b0 r0 l0 t0 lines">26</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+</tr>
+</table></div>
+<div class="para logical" id="ex-license-plates-3-3">
+<div class="para">By the FCP,</div>
+<div class="displaymath process-math" id="ex-license-plates-3-3-1">
+\begin{equation*}
+26 \cdot 26 \cdot 10 \cdot 10 \cdot 10 = 676{,}000 \text{ plates.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-license-plates-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.1"><a tabindex="-1" href="#ex-license-plates-3" title="Copy heading and permalink for Solution 1.3.1" aria-label="Copy heading and permalink for Solution 1.3.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3: Rhode Island License Plates"><a tabindex="-1" href="#ex-license-plates" title="Copy heading and permalink for Example 1.3: Rhode Island License Plates" aria-label="Copy heading and permalink for Example 1.3: Rhode Island License Plates">🔗</a></div>
+</article></details>
+<details id="yt-new-car" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Options for a New Car.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="yt-new-car-2-1">You are purchasing a new car! You have already chosen the make and model, but there are some additional options. The dealer offers six color options, four wheel options, a gas or hybrid motor, and an automatic or manual transmission. In how many ways can your new car be purchased with regard to these options?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-new-car-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-new-car-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="yt-new-car-3-1">Use the slot method, with one slot for each option to be chosen.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-new-car-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Choice to make</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Color</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Wheels</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Motor</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Transmission</th>
+</tr>
+<tr>
+<th scope="row" class="l m b0 r0 l0 t0 lines">Number of options</th>
+<td class="c m b0 r0 l0 t0 lines">6</td>
+<td class="c m b0 r0 l0 t0 lines">4</td>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+<td class="c m b0 r0 l0 t0 lines">2</td>
+</tr>
+</table></div>
+<div class="para" id="yt-new-car-3-3">By the FCP, <span class="process-math">\(6 \cdot 4 \cdot 2 \cdot 2 = 96\text{.}\)</span> Even after choosing the make and model, there are still 96 ways to customize the vehicle!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-new-car-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.4.1"><a tabindex="-1" href="#yt-new-car-3" title="Copy heading and permalink for Solution 1.4.1" aria-label="Copy heading and permalink for Solution 1.4.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.4: You Try: Options for a New Car"><a tabindex="-1" href="#yt-new-car" title="Copy heading and permalink for Checkpoint 1.4: You Try: Options for a New Car" aria-label="Copy heading and permalink for Checkpoint 1.4: You Try: Options for a New Car">🔗</a></div>
+</article></details>
+<details id="yt-product-codes" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Product Codes.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="yt-product-codes-2-1">A company places a 6-symbol code on its products. The code consists of four digits, the first of which must be a 5, followed by two letters, the first of which cannot be a vowel (a, e, i, o, u). How many codes are possible?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-product-codes-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-product-codes-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="yt-product-codes-3-1">Apply the FCP while respecting the restrictions. The first digit has only 1 option (it must be a 5), and the first letter has <span class="process-math">\(26 - 5 = 21\)</span> options (no vowels).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-product-codes-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Choice to make</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit (only 5)</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Digit</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Letter (no vowel)</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Letter</th>
+</tr>
+<tr>
+<th scope="row" class="l m b0 r0 l0 t0 lines">Number of options</th>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">10</td>
+<td class="c m b0 r0 l0 t0 lines">21</td>
+<td class="c m b0 r0 l0 t0 lines">26</td>
+</tr>
+</table></div>
+<div class="para logical" id="yt-product-codes-3-3">
+<div class="displaymath process-math" id="yt-product-codes-3-3-1">
+\begin{equation*}
+1 \cdot 10 \cdot 10 \cdot 10 \cdot 21 \cdot 26 = 546{,}000 \text{ codes.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-product-codes-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.5.1"><a tabindex="-1" href="#yt-product-codes-3" title="Copy heading and permalink for Solution 1.5.1" aria-label="Copy heading and permalink for Solution 1.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.5: You Try: Product Codes"><a tabindex="-1" href="#yt-product-codes" title="Copy heading and permalink for Checkpoint 1.5: You Try: Product Codes" aria-label="Copy heading and permalink for Checkpoint 1.5: You Try: Product Codes">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.1: The Fundamental Counting Principle"><a tabindex="-1" href="#subsec-fcp" title="Copy heading and permalink for Subsection 1.1: The Fundamental Counting Principle" aria-label="Copy heading and permalink for Subsection 1.1: The Fundamental Counting Principle">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-factorials">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Factorials</span>
+</h2>
+<details id="ex-f1-finish" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finishing Orders in an F1 Race.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-f1-finish-2-1">Auto racing, and in particular Formula 1 (F1), has become a popular sport in the United States, largely due to the Netflix documentary series <span class="booktitle">Drive to Survive</span>. An F1 race has a field of 20 drivers. Assuming there are no ties, in how many different orders can the drivers finish the race?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-f1-finish-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-f1-finish-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-f1-finish-3-1">
+<div class="para">There are 20 drivers who could finish first, then 19 remaining drivers for second, 18 for third, and so on, down to 1 driver for last place. By the FCP we need</div>
+<div class="displaymath process-math" id="ex-f1-finish-3-1-1">
+\begin{equation*}
+20 \cdot 19 \cdot 18 \cdot 17 \cdots 2 \cdot 1,
+\end{equation*}
+</div>
+<div class="para">which is over 2 quintillion, a 2 followed by eighteen zeros!</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-f1-finish-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.6.1"><a tabindex="-1" href="#ex-f1-finish-3" title="Copy heading and permalink for Solution 1.6.1" aria-label="Copy heading and permalink for Solution 1.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.6: Finishing Orders in an F1 Race"><a tabindex="-1" href="#ex-f1-finish" title="Copy heading and permalink for Example 1.6: Finishing Orders in an F1 Race" aria-label="Copy heading and permalink for Example 1.6: Finishing Orders in an F1 Race">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-factorials-3">This is tedious to calculate by hand, even for a smaller product like <span class="process-math">\(8 \cdot 7 \cdot 6 \cdots 1\text{.}\)</span> Instead, we use factorial notation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-factorials-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-factorial"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Factorial.</span>
+</h3>
+<div class="para logical" id="def-factorial-2-1">
+<div class="para">The <dfn class="terminology">factorial</dfn> of a natural number <span class="process-math">\(x\text{,}\)</span> written <span class="process-math">\(x!\text{,}\)</span> is the product of the number <span class="process-math">\(x\)</span> and every natural number less than <span class="process-math">\(x\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="def-factorial-2-1-6">
+\begin{equation*}
+x! = x \cdot (x - 1) \cdot (x - 2) \cdots 2 \cdot 1.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-factorial-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.7: Factorial"><a tabindex="-1" href="#def-factorial" title="Copy heading and permalink for Definition 1.7: Factorial" aria-label="Copy heading and permalink for Definition 1.7: Factorial">🔗</a></div>
+</article>
+<div class="para" id="subsec-factorials-5">Using this notation, the number of finishing orders in <a href="sec-counting-methods.html#ex-f1-finish" class="xref" data-knowl="./knowl/xref/ex-f1-finish.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.6: Finishing Orders in an F1 Race">Example 1.6</a> is <span class="process-math">\(20!\text{,}\)</span> which is over 2 quintillion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-factorials-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-eight-factorial" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a Factorial.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-eight-factorial-2-1">Evaluate <span class="process-math">\(8!\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-eight-factorial-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-eight-factorial-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-eight-factorial-3-1">
+<div class="displaymath process-math" id="ex-eight-factorial-3-1-1">
+\begin{equation*}
+8! = 8 \cdot 7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 40{,}320.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-eight-factorial-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.8.1"><a tabindex="-1" href="#ex-eight-factorial-3" title="Copy heading and permalink for Solution 1.8.1" aria-label="Copy heading and permalink for Solution 1.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.8: Evaluating a Factorial"><a tabindex="-1" href="#ex-eight-factorial" title="Copy heading and permalink for Example 1.8: Evaluating a Factorial" aria-label="Copy heading and permalink for Example 1.8: Evaluating a Factorial">🔗</a></div>
+</article></details>
+<article class="technology computation-like" id="tech-factorial"><h3 class="heading">
+<span class="type">Technology</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Factorials on a Calculator.</span>
+</h3>
+<div class="para" id="tech-factorial-2">Try entering a factorial into your calculator or into the Desmos online graphing calculator.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tech-factorial-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Technology 1.9: Factorials on a Calculator"><a tabindex="-1" href="#tech-factorial" title="Copy heading and permalink for Technology 1.9: Factorials on a Calculator" aria-label="Copy heading and permalink for Technology 1.9: Factorials on a Calculator">🔗</a></div>
+</article>
+<article class="remark remark-like" id="rem-zero-factorial"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Zero Factorial.</span>
+</h3>
+<div class="para" id="rem-zero-factorial-2">By definition, <span class="process-math">\(0! = 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rem-zero-factorial-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 1.10: Zero Factorial"><a tabindex="-1" href="#rem-zero-factorial" title="Copy heading and permalink for Remark 1.10: Zero Factorial" aria-label="Copy heading and permalink for Remark 1.10: Zero Factorial">🔗</a></div>
+</article>
+<div class="para" id="subsec-factorials-9">We can also use the definition of a factorial to simplify expressions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-factorials-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-simplify-factorial" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Simplifying a Quotient of Factorials.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-simplify-factorial-2-1">Simplify <span class="process-math">\(\dfrac{6!}{4!}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-simplify-factorial-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-simplify-factorial-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-simplify-factorial-3-1">
+<div class="para">Write out both factorials. The factors <span class="process-math">\(4 \cdot 3 \cdot 2 \cdot 1\)</span> appear in both the numerator and the denominator, and together they make <span class="process-math">\(\frac{4!}{4!} = 1\text{,}\)</span> so they divide out:</div>
+<div class="displaymath process-math" id="ex-simplify-factorial-3-1-3">
+\begin{align*}
+\frac{6!}{4!} \amp = \frac{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}{4 \cdot 3 \cdot 2 \cdot 1}\\
+\amp = 6 \cdot 5 \cdot \frac{4!}{4!}\\
+\amp = 6 \cdot 5 = 30.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-simplify-factorial-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.11.1"><a tabindex="-1" href="#ex-simplify-factorial-3" title="Copy heading and permalink for Solution 1.11.1" aria-label="Copy heading and permalink for Solution 1.11.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.11: Simplifying a Quotient of Factorials"><a tabindex="-1" href="#ex-simplify-factorial" title="Copy heading and permalink for Example 1.11: Simplifying a Quotient of Factorials" aria-label="Copy heading and permalink for Example 1.11: Simplifying a Quotient of Factorials">🔗</a></div>
+</article></details>
+<details id="yt-simplify-factorial" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Simplifying Factorials.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="yt-simplify-factorial-2-1">Simplify <span class="process-math">\(\dfrac{16!}{11!}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-simplify-factorial-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-simplify-factorial-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="yt-simplify-factorial-3-1">
+<div class="para">The factors <span class="process-math">\(11 \cdot 10 \cdots 1 = 11!\)</span> divide out, leaving</div>
+<div class="displaymath process-math" id="yt-simplify-factorial-3-1-2">
+\begin{equation*}
+\frac{16!}{11!} = 16 \cdot 15 \cdot 14 \cdot 13 \cdot 12 = 524{,}160.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-simplify-factorial-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.12.1"><a tabindex="-1" href="#yt-simplify-factorial-3" title="Copy heading and permalink for Solution 1.12.1" aria-label="Copy heading and permalink for Solution 1.12.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.12: You Try: Simplifying Factorials"><a tabindex="-1" href="#yt-simplify-factorial" title="Copy heading and permalink for Checkpoint 1.12: You Try: Simplifying Factorials" aria-label="Copy heading and permalink for Checkpoint 1.12: You Try: Simplifying Factorials">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2: Factorials"><a tabindex="-1" href="#subsec-factorials" title="Copy heading and permalink for Subsection 1.2: Factorials" aria-label="Copy heading and permalink for Subsection 1.2: Factorials">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-permutations">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Permutations</span>
+</h2>
+<div class="para" id="subsec-permutations-2">The Fundamental Counting Principle is actually a special case of what is called a permutation. In each example so far, every available choice was used, but this is not always the case! Consider the F1 example again: spectators are often only interested in who finishes first, second, and third.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-permutations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-f1-top-three" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Top Three Finishers.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="ex-f1-top-three-2-1">A race has 20 drivers and no ties. In how many ways can the top 3 finish?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-f1-top-three-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-f1-top-three-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-f1-top-three-3-1">Use the slot method with one slot for each of the top three places.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-f1-top-three-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Choice to be made</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">1st place</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">2nd place</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">3rd place</th>
+</tr>
+<tr>
+<th scope="row" class="l m b0 r0 l0 t0 lines">Number of options</th>
+<td class="c m b0 r0 l0 t0 lines">20</td>
+<td class="c m b0 r0 l0 t0 lines">19</td>
+<td class="c m b0 r0 l0 t0 lines">18</td>
+</tr>
+</table></div>
+<div class="para logical" id="ex-f1-top-three-3-3">
+<div class="para">So there are <span class="process-math">\(20 \cdot 19 \cdot 18 = 6{,}840\)</span> ways for the top three to finish. We can also write this product with factorial notation, dividing out the 17 drivers we do not need:</div>
+<div class="displaymath process-math" id="ex-f1-top-three-3-3-2">
+\begin{equation*}
+20 \cdot 19 \cdot 18 = \frac{20!}{17!} = \frac{20!}{(20 - 3)!} = {}_{20}P_{3}.
+\end{equation*}
+</div>
+<div class="para">This is called a <dfn class="terminology">permutation</dfn>, and it is read “the number of permutations of 20 drivers taken 3 at a time.”</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-f1-top-three-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.13.1"><a tabindex="-1" href="#ex-f1-top-three-3" title="Copy heading and permalink for Solution 1.13.1" aria-label="Copy heading and permalink for Solution 1.13.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.13: The Top Three Finishers"><a tabindex="-1" href="#ex-f1-top-three" title="Copy heading and permalink for Example 1.13: The Top Three Finishers" aria-label="Copy heading and permalink for Example 1.13: The Top Three Finishers">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="def-permutation"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Permutation.</span>
+</h3>
+<div class="para logical" id="def-permutation-2-1">
+<div class="para">A <dfn class="terminology">permutation</dfn> is an ordered arrangement of items that occurs when</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="def-permutation-2-1-2">
+<li id="def-permutation-2-1-2-1">
+<div class="para" id="def-permutation-2-1-2-1-1">no item is used more than once, and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-permutation-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#def-permutation-2-1-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="def-permutation-2-1-2-2">
+<div class="para" id="def-permutation-2-1-2-2-1">the order makes a difference.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-permutation-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#def-permutation-2-1-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-permutation-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-permutation-2-2">
+<div class="para">A permutation of <span class="process-math">\(n\)</span> items taken <span class="process-math">\(r\)</span> at a time is given by</div>
+<div class="displaymath process-math" id="def-permutation-2-2-3">
+\begin{equation*}
+{}_{n}P_{r} = \frac{n!}{(n - r)!}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-permutation-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.14: Permutation"><a tabindex="-1" href="#def-permutation" title="Copy heading and permalink for Definition 1.14: Permutation" aria-label="Copy heading and permalink for Definition 1.14: Permutation">🔗</a></div>
+</article>
+<details id="yt-comedy-club" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Scheduling Comedians.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="yt-comedy-club-2-1">The Comedy Store in Hollywood is arguably the most famous comedy club in the United States. Suppose the club has six comedians ready to perform, but only four spots on the schedule. In how many ways can the club schedule four of them to perform?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-comedy-club-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-comedy-club-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="yt-comedy-club-3-1">
+<div class="para">The order of the performers matters, so this is a permutation with <span class="process-math">\(n = 6\)</span> and <span class="process-math">\(r = 4\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="yt-comedy-club-3-1-3">
+\begin{equation*}
+{}_{6}P_{4} = \frac{6!}{(6 - 4)!} = \frac{6!}{2!} = 6 \cdot 5 \cdot 4 \cdot 3 = 360 \text{ ways.}
+\end{equation*}
+</div>
+<div class="para">There are 360 ways to have a permutation of 6 comedians taken 4 at a time.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-comedy-club-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.15.1"><a tabindex="-1" href="#yt-comedy-club-3" title="Copy heading and permalink for Solution 1.15.1" aria-label="Copy heading and permalink for Solution 1.15.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.15: You Try: Scheduling Comedians"><a tabindex="-1" href="#yt-comedy-club" title="Copy heading and permalink for Checkpoint 1.15: You Try: Scheduling Comedians" aria-label="Copy heading and permalink for Checkpoint 1.15: You Try: Scheduling Comedians">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3: Permutations"><a tabindex="-1" href="#subsec-permutations" title="Copy heading and permalink for Subsection 1.3: Permutations" aria-label="Copy heading and permalink for Subsection 1.3: Permutations">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-combinations">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Combinations</span>
+</h2>
+<div class="para logical" id="subsec-combinations-2">
+<div class="para">Consider the following two scenarios.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="subsec-combinations-2-1">
+<li id="subsec-combinations-2-1-1">
+<div class="para" id="subsec-combinations-2-1-1-1">A corporation will elect new members to its seven-person board of directors. There are ten people applying to be on the board.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#subsec-combinations-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="subsec-combinations-2-1-2">
+<div class="para" id="subsec-combinations-2-1-2-1">Another corporation already has its board of directors (seven people). In how many ways can they elect a president, vice president, treasurer, and secretary?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#subsec-combinations-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-combinations-3">Take a moment and try to determine the major difference between these two problems.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-combinations-4">The key is the importance of particular positions: <em class="emphasis">being on</em> the board versus <em class="emphasis">having a position on</em> the board. Put yourself in the shoes of scenario (a). If you are selected to be on the board first, does it make any difference if you were selected seventh instead? No, since both the first person and the seventh person selected serve on the board.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-combinations-5">However, as soon as we assign particular positions to board members, the order of selection makes a difference. We say that order <em class="emphasis">does not</em> matter in scenario (a) and order <em class="emphasis">does</em> matter in scenario (b). Scenario (b) is a permutation, while scenario (a) is what we call a <em class="emphasis">combination</em> of seven people chosen from ten.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-combination"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Combination.</span>
+</h3>
+<div class="para logical" id="def-combination-2-1">
+<div class="para">A <dfn class="terminology">combination</dfn> of items occurs when</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="def-combination-2-1-2">
+<li id="def-combination-2-1-2-1">
+<div class="para" id="def-combination-2-1-2-1-1">the items are selected from the same group,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-combination-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#def-combination-2-1-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="def-combination-2-1-2-2">
+<div class="para" id="def-combination-2-1-2-2-1">no item is used more than once, and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-combination-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#def-combination-2-1-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="def-combination-2-1-2-3">
+<div class="para" id="def-combination-2-1-2-3-1">the order of the items makes no difference.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-combination-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#def-combination-2-1-2-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-combination-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-combination-2-2">
+<div class="para">A combination of <span class="process-math">\(n\)</span> items taken <span class="process-math">\(r\)</span> at a time is given by</div>
+<div class="displaymath process-math" id="def-combination-2-2-3">
+\begin{equation*}
+{}_{n}C_{r} = \frac{n!}{(n - r)! \, r!}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-combination-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.16: Combination"><a tabindex="-1" href="#def-combination" title="Copy heading and permalink for Definition 1.16: Combination" aria-label="Copy heading and permalink for Definition 1.16: Combination">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-combinations-7">
+<div class="para">Notice what is special about the combination formula:</div>
+<div class="displaymath process-math" id="subsec-combinations-7-1">
+\begin{equation*}
+{}_{n}C_{r} = \frac{n!}{(n - r)! \, r!} = \frac{n!}{(n - r)!} \cdot \frac{1}{r!} = {}_{n}P_{r} \cdot \frac{1}{r!}.
+\end{equation*}
+</div>
+<div class="para">If we have <span class="process-math">\(n\)</span> items and want <span class="process-math">\(r\)</span> of them, there are <span class="process-math">\(r!\)</span> times as many arrangements when order matters as when order does not matter. The combination formula simply divides out the different orders of the items.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-combinations-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="yt-board-of-directors" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Electing a Board of Directors.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="yt-board-of-directors-2-1">Return to scenario (a). In how many ways can the corporation elect seven of the ten applicants to its board of directors?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-board-of-directors-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-board-of-directors-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="yt-board-of-directors-3-1">
+<div class="para">Order does not matter here, so we apply the combination formula with <span class="process-math">\(n = 10\)</span> and <span class="process-math">\(r = 7\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="yt-board-of-directors-3-1-3">
+\begin{equation*}
+{}_{10}C_{7} = \frac{10!}{(10 - 7)! \, 7!} = \frac{10!}{3! \, 7!} = 120 \text{ ways.}
+\end{equation*}
+</div>
+<div class="para">There are 120 ways for the corporation to form a seven-person board from ten applicants.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-board-of-directors-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.17.1"><a tabindex="-1" href="#yt-board-of-directors-3" title="Copy heading and permalink for Solution 1.17.1" aria-label="Copy heading and permalink for Solution 1.17.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.17: You Try: Electing a Board of Directors"><a tabindex="-1" href="#yt-board-of-directors" title="Copy heading and permalink for Checkpoint 1.17: You Try: Electing a Board of Directors" aria-label="Copy heading and permalink for Checkpoint 1.17: You Try: Electing a Board of Directors">🔗</a></div>
+</article></details>
+<details id="ex-powerball-tickets" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">How Many Powerball Tickets Are Possible?</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-powerball-tickets-2-1">
+<div class="para">To play Powerball, you</div>
+<ul class="disc" id="ex-powerball-tickets-2-1-1">
+<li id="ex-powerball-tickets-2-1-1-1">
+<div class="para" id="ex-powerball-tickets-2-1-1-1-1">choose five numbers from 1 to 69 (no repeats), and then<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-powerball-tickets-2-1-1-2">
+<div class="para" id="ex-powerball-tickets-2-1-1-2-1">choose one Powerball number from 1 to 26, which can repeat one of the first five.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-powerball-tickets-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">This creates a six-number game slip. There are multiple ways to win, but to win the jackpot you must match all five numbers and the Powerball. How many different game slips are possible?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-powerball-tickets-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-powerball-tickets-3-1">Take a moment to think: is this a permutation or a combination? The answer is a little tricky. Suppose you choose 25, 2, 11, 19, and 62, and then choose 13 for the Powerball. Once you submit your game slip, the first five numbers are put in order for you, so the order of your selection does not matter.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-powerball-tickets-3-2">
+<div class="para">
+<em class="alert">Five numbers:</em> the number of ways to choose the first five numbers is a combination of five items chosen from sixty-nine, with <span class="process-math">\(n = 69\)</span> and <span class="process-math">\(r = 5\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-powerball-tickets-3-2-4">
+\begin{equation*}
+{}_{69}C_{5} = \frac{69!}{(69 - 5)! \, 5!} = 11{,}238{,}513 \text{ ways.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-powerball-tickets-3-3">
+<div class="para">
+<em class="alert">The Powerball number:</em> for every way to choose the five numbers, there are still 26 ways to choose the Powerball number. Applying the FCP,</div>
+<div class="displaymath process-math" id="ex-powerball-tickets-3-3-2">
+\begin{equation*}
+{}_{69}C_{5} \cdot 26 = 11{,}238{,}513 \cdot 26 = 292{,}201{,}338 \text{ game slips.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-powerball-tickets-3-4">So the answer to the guessing question at the start of these notes is about 292 million: far more than 69 million, but well short of billions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-powerball-tickets-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.18.1"><a tabindex="-1" href="#ex-powerball-tickets-3" title="Copy heading and permalink for Solution 1.18.1" aria-label="Copy heading and permalink for Solution 1.18.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.18: How Many Powerball Tickets Are Possible?"><a tabindex="-1" href="#ex-powerball-tickets" title="Copy heading and permalink for Example 1.18: How Many Powerball Tickets Are Possible?" aria-label="Copy heading and permalink for Example 1.18: How Many Powerball Tickets Are Possible?">🔗</a></div>
+</article></details>
+<details id="yt-choose-method" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">You Try: Permutation or Combination?</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para logical" id="yt-choose-method-2-1">
+<div class="para">For each scenario, decide whether order matters, then solve using the appropriate method.</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="yt-choose-method-2-1-1">
+<li id="yt-choose-method-2-1-1-1">
+<div class="para" id="yt-choose-method-2-1-1-1-1">Of 12 possible books, you plan to take 4 with you on vacation. How many different collections of 4 books can you take?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#yt-choose-method-2-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="yt-choose-method-2-1-1-2">
+<div class="para" id="yt-choose-method-2-1-1-2-1">Fifty people purchase raffle tickets, and three winning tickets are selected at random. If the first-place prize is $1,000, second place is $500, and third place is $100, in how many different ways can the prizes be awarded?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#yt-choose-method-2-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="yt-choose-method-2-1-1-3">
+<div class="para" id="yt-choose-method-2-1-1-3-1">In December 2011, the U.S. Senate consisted of 51 Democrats, 47 Republicans, and 2 Independents. How many distinct 5-person committees can be formed if each committee must have 3 Democrats and 2 Republicans?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#yt-choose-method-2-1-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="yt-choose-method-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="yt-choose-method-3-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="yt-choose-method-3-1-1">
+<li id="yt-choose-method-3-1-1-1">
+<div class="para logical" id="yt-choose-method-3-1-1-1-1">
+<div class="para">The order of the books does not matter, so this is a combination of 4 books chosen from 12:</div>
+<div class="displaymath process-math" id="yt-choose-method-3-1-1-1-1-1">
+\begin{equation*}
+{}_{12}C_{4} = 495 \text{ collections.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#yt-choose-method-3-1-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="yt-choose-method-3-1-1-2">
+<div class="para logical" id="yt-choose-method-3-1-1-2-1">
+<div class="para">The order in which the tickets are drawn matters, since each place has a different prize:</div>
+<div class="displaymath process-math" id="yt-choose-method-3-1-1-2-1-1">
+\begin{equation*}
+{}_{50}P_{3} = 50 \cdot 49 \cdot 48 = 117{,}600 \text{ ways.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#yt-choose-method-3-1-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="yt-choose-method-3-1-1-3">
+<div class="para logical" id="yt-choose-method-3-1-1-3-1">
+<div class="para">When members are selected for a committee, order does not matter (unless there are committee positions or assignments). We need a combination of 3 Democrats from 51 and a combination of 2 Republicans from 47. Each choice of Democrats can be paired with each choice of Republicans, so we apply the FCP:</div>
+<div class="displaymath process-math" id="yt-choose-method-3-1-1-3-1-1">
+\begin{equation*}
+{}_{51}C_{3} \cdot {}_{47}C_{2} = 20{,}825 \cdot 1{,}081 = 22{,}511{,}825 \text{ committees.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-3-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#yt-choose-method-3-1-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#yt-choose-method-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.19.1"><a tabindex="-1" href="#yt-choose-method-3" title="Copy heading and permalink for Solution 1.19.1" aria-label="Copy heading and permalink for Solution 1.19.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 1.19: You Try: Permutation or Combination?"><a tabindex="-1" href="#yt-choose-method" title="Copy heading and permalink for Checkpoint 1.19: You Try: Permutation or Combination?" aria-label="Copy heading and permalink for Checkpoint 1.19: You Try: Permutation or Combination?">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.4: Combinations"><a tabindex="-1" href="#subsec-combinations" title="Copy heading and permalink for Subsection 1.4: Combinations" aria-label="Copy heading and permalink for Subsection 1.4: Combinations">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1: Counting Methods"><a tabindex="-1" href="#sec-counting-methods" title="Copy heading and permalink for Section 1: Counting Methods" aria-label="Copy heading and permalink for Section 1: Counting Methods">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="document-2.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-intro-probability.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
